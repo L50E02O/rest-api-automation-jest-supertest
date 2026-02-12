@@ -1,0 +1,5 @@
+.cursorrules
+node_modules/
+coverage/
+.env
+*.log
